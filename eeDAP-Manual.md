@@ -3,7 +3,7 @@ Table of Contents:
  * [Getting Started with eeDAP](#getting-started-with-eedap)
       * [Download and Install](#download-and-install)
       * [Run Software](#Run-Software)
-      * [Camera Setup, Test, and Alignment](#Camera-Setup,-Test,-and-Alignment)
+      * [Camera Setup, Test, and Alignment](#camera-setup-test-and-alignment)
       * [Stage](#Stage)
       * [Software Requirements & Possible Errors](#Software-Requirements)
       * [Input File](#Input-File)
