@@ -1,4 +1,4 @@
-Table of Contents:
+# Table of Contents:
  * [Introduction](#Introduction)
  * [Getting Started with eeDAP](#getting-started-with-eedap)
       * [Download and Install](#download-and-install)
