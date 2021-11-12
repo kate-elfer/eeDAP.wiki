@@ -1,20 +1,20 @@
 Table of Contents:
  * [Introduction](#Introduction)
- * [Getting Started with eeDAP](#GettingStartedwitheeDAP)
-      * [Download and Install](##DownloadandInstall)
-      * [Run Software](##RunSoftware)
-      * [Camera Setup, Test, and Alignment](##Camera Setup,Test,andAlignment)
-      * [Stage](##Stage)
-      * [Software Requirements & Possible Errors](##SoftwareRequirements)
-      * [Input File](##InputFile)
-      * [Output File](##OutputFile)
+ * [Getting Started with eeDAP](#getting-started-with-eedap)
+      * [Download and Install](#download-and-install)
+      * [Run Software](#Run-Software)
+      * [Camera Setup, Test, and Alignment](#Camera-Setup,-Test,-and-Alignment)
+      * [Stage](#Stage)
+      * [Software Requirements & Possible Errors](#Software-Requirements)
+      * [Input File](#Input-File)
+      * [Output File](#Output-File)
  * [Workflow: Operator Needs](#Workflow)
-      * [eeDAP Administrator Input Screen Window](##eeDAPAdministratorInputScreenWindow)
-      * [MicroRT Registration](##MicroRTRegistration)
-      * [GUI Welcome Page Window](##GUI WelcomePageWindow)
-      * [Experiment Interface](##ExperimentInterface)
-      * [Thank You & Directory Structure](##ThankYouWindow)
-  
+      * [eeDAP Administrator Input Screen Window](#eeDAP-Administrator-Input-Screen-Window)
+      * [MicroRT Registration](#MicroRT-Registration)
+      * [GUI Welcome Page Window](#GUI-Welcome-Page-Window)
+      * [Experiment Interface](#Experiment-Interface)
+      * [Thank You & Directory Structure](#Thank-You-Window)
+
 ----
  
  
