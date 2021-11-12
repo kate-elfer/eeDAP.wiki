@@ -65,6 +65,7 @@ FN            |	Field Number
  *	Catherine Conway
  *	Marios Gravielides
  *	Adam Wunderlich
+----
 
 # Getting Started with eeDAP
 Information on how to download, install, and run eeDAP. eeDAP is available for download for Windows and Linux users.
@@ -250,6 +251,7 @@ Note: In input file, do not need to define slot ID and ROI center position.
      * _Dynamic Stop:_ eeDAP records reading result task by task continually. If the reader only finishes part of tasks in an input file, eeDAP generates a temporary output file that records finished results. The temporary output file is saved in "Output_Files" folder.
      * _Dynamic Start:_ eeDAP can continue unfinished task. eeDAP can load in a temporary output file and continue where left off. When a reader browses the temporary output file, the reader should set browsed file format to "All Files". eeDAP will generate a "Output_Files" folder in the temporary output file directory and save the new output file in it.
 
+----
  
 # Hardware and Software Requirement
 Directions on how to set up the hardware and all the equipment to complete the experiment
@@ -609,6 +611,7 @@ Refer to the Input File section for basics on the content of the Output file and
     * "finish" task: not change.
     * study tasks: keep input contains in input file and additional column for the task duration (amount of time the reader spent on each task in recorded in seconds) and some other columns related to the reader’s answers (different for different kinds of task).
 
+----
  
 # WorkFlow
 Guidelines of eeDAP in more detail.
@@ -726,6 +729,8 @@ When user clicks "Get position", "Move stage" or "Take image" buttons, current s
 
 ##### Move Stage
 Move the stage to the position that user input in part 6. This button only enables when user inputs both X and Y position in part 6 eeDAP 
+
+----
 
 # Github website:
 ### https://github.com/DIDSR/eeDAP 
