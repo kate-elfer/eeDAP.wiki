@@ -1,3 +1,5 @@
+For introduction to eeDAP and the HTT Data Collection Project, please see [Wiki Home](https://github.com/kate-elfer/eeDAP/Home)
+----
 # Table of Contents:
  * [Introduction](#Introduction)
  * [Getting Started with eeDAP](#getting-started-with-eedap)
