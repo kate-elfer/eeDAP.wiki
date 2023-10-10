@@ -11,7 +11,7 @@ To learn more about eeDAP and its use in data collection efforts:
  * [See our group project on the NCI Hub: eeDAP Studies](https://ncihub.org/groups/eedapstudies)
 
 # Quick Look-Up: Software Requirements
-A list of all installed Software:
+A list of all installed Software on the eeDAP Development Computer in Bldg 62 Room 3139:
  * Matlab 2021a - version 9.10.01649659
    * License: 659504
    * OS Windows 10 Pro Version 10.0
