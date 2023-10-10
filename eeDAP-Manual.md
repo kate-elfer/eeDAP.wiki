@@ -16,6 +16,7 @@ For introduction to eeDAP and the HTT Data Collection Project, please see [Wiki 
       * [GUI Welcome Page Window](#GUI-Welcome-Page-Window)
       * [Experiment Interface](#Experiment-Interface)
       * [Thank You & Directory Structure](#Thank-You-Window)
+ * [Study Essentials](#Study-Essentials)
 
 ----
  
@@ -757,6 +758,10 @@ When user clicks "Get position", "Move stage" or "Take image" buttons, current s
 
 ##### Move Stage
 Move the stage to the position that user input in part 6. This button only enables when user inputs both X and Y position in part 6 eeDAP 
+
+
+# Study Essentials
+
 
 ----
 
